@@ -367,3 +367,9 @@ Production takes ink + berry ([ADR 0019](https://github.com/Basel-Ghonaim/masaha
 | What changed | Where |
 |---|---|
 | Home lists the spaces open by their hours, verified or not, titles the section «مفتوحة الآن» / “Open now”, and opens the Directory with `?open=1`; `TodayHours` selects its day on Gaza's clock. This directly corrects the originals, by the owner's explicit exception to the variant rule | `prototype/Home.html`, `prototype/masaha/shared.jsx` |
+
+## P3 — the full auth pages' band (2026-11-29)
+
+| What changed | Where |
+|---|---|
+| The owner's decision for the full auth pages after the sign-in in place: today's card over a berry-to-plum band at the top of the page; two pictures (1440, Arabic, light and dark) | `decisions/auth.md`, `decisions/auth-p3/` |

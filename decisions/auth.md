@@ -291,3 +291,22 @@ password, by design (the API never says which): its state is `error`.
 - 2026-11-15 — **the order** (the owner's points): register's owners' note under the lede, before the form; the privacy line under the button; the foot one line («لديك حساب؟ تسجيل الدخول» / «ليس لديك حساب؟ إنشاء حساب») — «العودة إلى الرئيسية» dropped from sign in and register, the logo being the way home. Forgot and reset keep their way back to sign in.
 - Promoted into the original: not yet.
 - Built in masaha: not yet.
+
+## The full pages after the sign-in in place (P3, 2026-11-29)
+
+Since the sign-in opens over the page the user was on (ADR 0021), the full pages (`/login`,
+`/register`, `/forgot-password`, and the reset and forced-change pages that share their shell) are
+for direct visits, reception's and owners' daily door, and the protected routes' redirects. The
+owner's decision (his A20): **they keep today's card, with one effect on the page**, a step back,
+by his own choice, from the brand panel this file describes above.
+
+- **Chosen:** a band of the berry-to-plum scale across the top of the page, under the header, the
+  card overlapping it (ADR 0022 point 4: the sign-in's brand area is a brand surface). Light:
+  `spark-600 → spark-800 → spark-900`; dark: `spark-800 → spark-900 → spark-950`. About a third of
+  the first screen on a desktop, shorter on a phone. Drawn on an empty card, 1440, Arabic:
+  [light](auth-p3/login-band-1440-light-ar.png) · [dark](auth-p3/login-band-1440-dark-ar.png).
+- **Not chosen:** a soft berry glow behind the card.
+- **The card's content** is the sign-in in place's (`Space details.md`): one arrangement of the forms
+  in both places.
+- Promoted into the original: no (drawn as a picture, not a variant).
+- Built in masaha: not yet (WI-C3).
