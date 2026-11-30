@@ -28,5 +28,7 @@ window.MASAHA_VARIANTS = (function () {
     'Change password': auth,
     // AUTH_IN_PLACE P1 (2026-11-24): the sign-in over the page (decisions/Space details.md).
     'Space details': [{ name: 'inplace', ar: 'الدخول في مكانه', en: 'Sign in in place', css: true }],
+    // The opening as a brand surface, 2026-11-30 (decisions/Home.md).
+    'Home': [{ name: 'opening', ar: 'الافتتاحية', en: 'Opening', css: true }],
   };
 })();

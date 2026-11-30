@@ -1,0 +1,20 @@
+/* Home ?v=opening: the opening as a brand surface (decisions/Home.md). The stops are masaha's role brand-surface. */
+.opening-ground {
+  padding-block: 40px 81px; color: var(--neutral-50);
+  background-image: linear-gradient(120deg, var(--spark-600) 0%, var(--spark-800) 60%, var(--spark-900) 100%);
+}
+[data-theme=dark] .opening-ground {
+  background-image: linear-gradient(120deg, var(--spark-800) 0%, var(--spark-900) 55%, var(--spark-950) 100%);
+}
+/* The card over the surface's lower edge: half of it on each side (57 of 114 px on a phone, 37 of 74 from 768). */
+.opening-search {
+  position: relative; margin-top: -57px; padding: 12px; background: var(--card);
+  border: 1px solid var(--card-border, var(--border)); border-radius: var(--radius); box-shadow: var(--elevation-raised);
+}
+/* The main action in the berry, the light theme's only (ADR 0022, revised); dark keeps the ink's light button. */
+[data-theme=light] .opening-submit { background: var(--spark-600); color: #fff; }
+[data-theme=light] .opening-submit:hover { background: var(--spark-700); }
+@media (min-width: 768px) {
+  .opening-ground { padding-block-end: 61px; }
+  .opening-search { margin-top: -37px; padding: 16px; }
+}
