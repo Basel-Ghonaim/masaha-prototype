@@ -33,4 +33,4 @@ Page: `prototype/Home.html` · screen 1 of [SCREENS.md](../SCREENS.md)
 - 2026-11-30 — the owner asked for the variant here before production (ADR 0020), and **approved
   `opening`**. It is built in masaha next.
 - Promoted into the original: not yet.
-- Built in masaha: not yet.
+- Built in masaha: [#165](https://github.com/Basel-Ghonaim/masaha/pull/165), 2026-12-01.
